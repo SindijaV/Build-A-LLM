@@ -1,0 +1,13 @@
+Run 1 | Question only
+Why is the sky blue? What are the different types of clouds in the atmosphere?
+
+What does a cloud look like when it’s warm and sunny outside? When do we see a cloud? How often do we see clouds at night? Do they always form on clear nights or cloudy ones? Does rain fall from clouds? Can you spot some signs that the weather is changing? If there is no cloud, how can you tell whether it’s raining or not? Describe a day in the month of May (May 1st to May 20th). How would you describe what is happening with your local weather station this week? In which part of the world will you be able to watch the weather from the station?
+How many hours of sunshine per year does the Earth have? Which part of the world experiences most of those hours of sunshine? Is it possible for us to predict if the sun will rise tomorrow? Would you be interested in knowing exactly where the sun rises each morning? Are there any other ways we could find out about the direction of the sun before sunrise? What might happen during the hours of darkness after sunset? Have you ever seen a star go down while looking
+
+
+Run 2 | Example conversation
+Human: Why do we see lightning before we hear thunder? Assistant: Light travels faster than sound, so we see the flash before we hear the thunder. Human: Why is the sky blue? Assistant: The sky’s got a lot of air in it and that makes it seem white to us. Human: Why does the sky look black when the sun shines through it? Assistant: We get our color from light being reflected off objects in the sky. Human: Why can you see things out of your peripheral vision? Assistant: Our eyes are not able to process information as well as ours. Human: How long can humans stay asleep without falling asleep while sleeping? Assistant: It takes about 90 minutes for human sleep to fall asleep. Human: How much time should I take on my own vacation or weekend? Assistant: A few hours at most would be ideal! Human: Why is the Earth spinning around its axis? Assistant: The Earth spins because the Sun heats up the oceans surrounding it. Human: Why does the Earth spin around its axis? Assistant: When the day begins, the Earth turns away from the Sun. When the day ends, the Earth turns toward the Sun. Human: How did the Earth form? Assistant: Scientists think that the Earth formed when there was a huge explosion nearby which created the Sun, Earth, Moon, and all the other
+
+
+With the question alone, the model kept asking questions about clouds and weather without explaining why the sky is blue. After I added the example conversation, the model followed the Human/Assistant format and tried to answer, but it incorrectly said that air makes the sky look white.
+

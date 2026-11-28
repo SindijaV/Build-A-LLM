@@ -1,0 +1,9 @@
+Run 1 | Without code
+1. 9.9
+2. 3
+3. Uqts
+
+Run 2 | Executed Python
+1. 9.9
+2. 3
+3. Uqts

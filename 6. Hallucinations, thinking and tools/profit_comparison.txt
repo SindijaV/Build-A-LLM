@@ -1,0 +1,19 @@
+Profit comparison
+
+Question used in all four runs
+A retailer buys 1,247 units at €38.75 each. It sells 83% of them, rounded down to whole units, at €64.90 each with a 12% discount. Customers return 7% of the sold units, rounded down, for full refunds; those units cannot be resold. Unsold units sell for €21.40 each. Shipping costs €2.85 per unit originally bought, and fixed costs are €6,730. What is the final profit? Round only the final amount to two decimals.
+
+Reported final answers
+Run 1 | Non-thinking | Give only the final answer. | €884.54 | Incorrect
+Run 2 | Non-thinking | Show the calculation before answering. | €930.46 | Correct
+Run 3 | Thinking | Give only the final answer. | €930.46 | Correct
+Run 4 | Thinking | Show the calculation before answering. | €930.46 | Correct
+
+Separate check using code
+The retailer initially sold 1,035 units and refunded 72, leaving 963 units sold at the discounted price. The remaining 212 units sold at €21.40 each.
+Revenue = 963 × €64.90 × 0.88 + 212 × €21.40 = €59,535.656
+Total costs = 1,247 × (€38.75 + €2.85) + €6,730 = €58,605.20
+Profit = €930.456, rounded to €930.46.
+
+Comparison
+The non-thinking model got 1 out of 2 answers correct, and the thinking model got 2 out of 2 correct. Asking to see the calculation changed the accuracy in my runs for the non-thinking model, which went from €884.54 to the correct €930.46, while the thinking model gave the correct answer both times.

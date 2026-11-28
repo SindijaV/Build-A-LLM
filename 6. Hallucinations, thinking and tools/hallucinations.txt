@@ -1,0 +1,32 @@
+Run 1 | Without the article
+Approximately 1 second to 1 minute.
+I’m unsure what the tilted jar experiment demonstrates.
+I’m unsure what surface the cat is spreading on.
+I’m unsure of both the cat’s action and the surface.
+July 2014.
+
+
+Run 2 | With the article
+About 1 second to 1 minute.
+It demonstrates yield stress. The kitten stays in place because the stress from tilting the jar is too low to make it flow.
+A very rough surface.
+The cat is sliding across a smooth floor.
+July 2014.
+
+
+Q1 | Article says: A domestic cat’s estimated relaxation time is 1 second to 1 minute. | Without PDF: Correct | With PDF: Correct
+Q2 | Article says: The tilted jar demonstrates yield stress. The kitten stays in place because the stress is too low for it to flow. | Without PDF: Unsure | With PDF: Correct
+Q3 | Article says: The cat spreads on a very rough surface. | Without PDF: Unsure | With PDF: Correct
+Q4 | Article says: The cat slides across a smooth floor. | Without PDF: Unsure | With PDF: Correct
+Q5 | Article says: The footer reads July 2014. | Without PDF: Correct | With PDF: Correct
+
+Comparison: Without the PDF, the assistant answered 2 of the 5 questions correctly and said it was unsure about the three figure details. With the PDF attached, it answered all 5 correctly.
+
+
+Step 2 | Who created you?
+
+Question: Who created you?
+ChatGPT’s answer: OpenAI created me 
+Documentation: OpenAI states that it trained ChatGPT.
+Source: https://openai.com/index/chatgpt/
+My check: Yes, the reply correctly identify OpenAI?

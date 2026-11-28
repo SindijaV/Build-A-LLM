@@ -1,0 +1,56 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "I want to start doing astrophotography as a hobby, any suggestions what could i do?"
+      },
+      {
+        "role": "assistant",
+        "content": "buy a telescope go to the planetarium buy a specificaly designed star catching camera"
+      }
+    ],
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_id": "7cce4047-8f87-42c4-9d75-a590c02be5b1",
+      "answer_id": "71f2a9a0-bf13-477c-87bc-347b190f2fa0"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Thank you.\nCan you explain American folk music to me?"
+      },
+      {
+        "role": "assistant",
+        "content": "American folk music is a broad category of music which is either native from the United States or because it developed there, out of foreign origins until it became a new type of music. Some examples of American folk music are Blues, Gospel and native American music."
+      }
+    ],
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_id": "1edf0e85-17de-4bd3-a669-882f0901b013",
+      "answer_id": "21c7de5b-a2a8-4630-af08-4146b0951584"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Great, which song are these lyrics from, and who wrote them? [lyrics] \"Have you heard of Peter Jones, the man who sells old rags and bones?\""
+      },
+      {
+        "role": "assistant",
+        "content": "These lyrics come from the ragtime song \"Junk Man Rag\", whose lyrics were written by Chris Smith and Ferdinand E. Mierisch. Charles Luckeyth \"Luckey\" Roberts is the composer of the piece."
+      }
+    ],
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_id": "57638497-22ac-4060-948b-553ecd491c92",
+      "answer_id": "30eed234-d2f8-4a37-a9b2-a3f13fea8f70"
+    }
+  }
+]
